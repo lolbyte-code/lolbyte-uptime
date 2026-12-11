@@ -5,16 +5,16 @@
     "icon": "https://raw.githubusercontent.com/lolbyte-code/lolbyte-service/14f187399868b8bc95467e3509d9da3160a0f077/src/main/resources/public/badger/favicon.ico",
     "slug": "lol-byte",
     "status": "up",
-    "uptime": "62.80%",
+    "uptime": "62.83%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 464,
-    "timeDay": 449,
-    "timeWeek": 461,
-    "timeMonth": 449,
-    "timeYear": 449,
+    "timeDay": 360,
+    "timeWeek": 447,
+    "timeMonth": 446,
+    "timeYear": 448,
     "dailyMinutesDown": {}
   }
 ]
